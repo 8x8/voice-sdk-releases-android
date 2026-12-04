@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: voice-sdk-releases-android
+  description: "Repository for voice sdk artifacts"
+  labels:
+    8x8.com/customer-impact: "false"
+  annotations:
+    github.com/project-slug: 8x8/voice-sdk-releases-android
+spec:
+  type: service
+  lifecycle: non-production
+  owner: cpaas-rtc-voice
